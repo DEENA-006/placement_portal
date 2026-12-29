@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#064e3b" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background Squircle -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#emeraldGrad)" />
+  <rect x="2" y="2" width="60" height="60" rx="16" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.4" fill="none" />
+
+  <!-- 360 Orbit Arc -->
+  <path d="M 12 40 A 22 14 0 1 0 52 40" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3" opacity="0.85" />
+  
+  <!-- Graduation Cap (Mortarboard) -->
+  <g filter="url(#shadow)">
+    <!-- Cap Top Diamond -->
+    <polygon points="32,16 52,26 32,36 12,26" fill="#ffffff" />
+    <polygon points="32,18 48,26 32,34 16,26" fill="#f8fafc" opacity="0.9" />
+    
+    <!-- Cap Skull Cap Underneath -->
+    <path d="M 20 29.5 L 20 38.5 C 20 42.5 44 42.5 44 38.5 L 44 29.5" fill="#e2e8f0" />
+    
+    <!-- Tassel Button -->
+    <circle cx="32" cy="26" r="2" fill="url(#goldGrad)" />
+    
+    <!-- Tassel String and Hanging Knot -->
+    <path d="M 32 26 Q 44 28 45 35" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linecap="round" fill="none" />
+    <circle cx="45" cy="36.5" r="1.8" fill="url(#goldGrad)" />
+  </g>
+
+  <!-- Small Sparkling Star Accent -->
+  <polygon points="49,15 50.5,18.5 54,20 50.5,21.5 49,25 47.5,21.5 44,20 47.5,18.5" fill="#fde047" opacity="0.95" />
+</svg>

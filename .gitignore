@@ -1,0 +1,34 @@
+# Environment & Secrets
+.env
+**/.env
+.env.*
+!**/.env.example
+!.env.example
+.mcp.json
+
+# Python / Backend
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Frontend / Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Databases & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
